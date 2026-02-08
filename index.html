@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Er jeg din nye yndlingselev?</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- “Flyvende hjerter” baggrund -->
+    <div class="hearts" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <main class="wrap">
+      <section class="card" id="card" role="group" aria-label="Valentine spørgsmål">
+        <h1 class="title">♡ Er jeg din nye yndlingselev? ♡</h1>
+
+        <figure class="media">
+          <img
+            id="mainGif"
+            src="please.gif"
+            alt="Cute valentine gif"
+            loading="lazy"
+          />
+        </figure>
+
+        <div class="actions" id="actions">
+          <button class="btn btn-yes" id="yesBtn" type="button">Ja</button>
+          <button class="btn btn-no" id="noBtn" type="button">Nej</button>
+        </div>
+      </section>
+
+      <section class="card success-card" id="successCard" hidden>
+        <h1 class="title">♡ Yay! ♡</h1>
+
+        <figure class="media">
+          <img
+            src="please.gif"
+            alt="Happy gif"
+            loading="lazy"
+          />
+        </figure>
+
+        <div class="contact-info">
+          <h2>Kontakt mig</h2>
+          <p><strong>Navn:</strong> Maria Kyed</p>
+          <p><strong>Email:</strong> maria.kyed1@gmail.com</p>
+          <p><strong>Telefon:</strong> +45 52 44 41 35</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
